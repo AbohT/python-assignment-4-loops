@@ -1,7 +1,7 @@
-## This Python script helps sort 100 students in the Federal University of Jos  into three groups based on their scores
+#### This Python Script Helps Sort 100 Students in the Federal University of Jos  into Groups Based on their Scores
 
 #### Step-by-Step
-    1. Start with a list of 100 students as provided; Each student is stored as a dictionary with:
+   1. Start with a list of 100 students as provided; Each student is stored as a dictionary with:
 	- id: a unique number
 	- name: the student’s name
 	- score: a number from 0 to 100
